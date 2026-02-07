@@ -1,0 +1,27 @@
+#id2{
+   color: blueviolet;
+   font-family: ;
+}
+/* this is comment */
+
+/* universal selector */
+
+*{
+   text-align: center;
+   background-color:pink;
+}
+.class1{
+    color:whitesmoke;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* group selector*/
+p,h1{
+    color: chartreuse;
+    background-color: black;
+}
+#id1,.class1{
+    background-color: chocolate;
+    color: aqua;
+}
